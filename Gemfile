@@ -24,7 +24,7 @@ group :development, :test do
 end
 
 group :development, :lint do
-  gem 'rubocop', '~> 1.92'
+  gem 'rubocop', '~> 1.93'
   gem 'solargraph', '~> 0.62'
 end
 
